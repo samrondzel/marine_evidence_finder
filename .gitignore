@@ -16,3 +16,5 @@ papers/
 *.log
 *.egg-info/
 .ruff_cache/
+notes/
+tatus*
